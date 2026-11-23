@@ -298,6 +298,16 @@
                 "BGInfo"
             ],
             "RegistrySettings":[
+                {
+                    "PreScriptBlocks":[
+                        "$Value = Get-ItemPropertyValue -Path $Item.Path -Name $Item.Name",
+                        "$Item.Value = '-XX:-UseBASE64Intrinsics ' + $Value"
+                    ],
+                    "Path":"hklm:\\SOFTWARE\\Omnissa\\Horizon\\Node Manager\\JVM",
+                    "Name":"JVMOptions",
+                    "Value":"",
+                    "Type":"String"
+                }
             ],
             "PostScriptBlocks":[
                 "Add-AntivirusExclusions -FSLogixPaths $Environment.DC.($State.DC).FSLogixPaths",
