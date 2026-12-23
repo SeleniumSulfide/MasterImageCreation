@@ -28,7 +28,7 @@ Install-Module -Name MasterImageCreation -Scope AllUsers -Force
 Export the template scripts, JSON configurations, and folder structures to your central network share or local repository directory:
 
 ```powershell
-Export-Templates -Path "\\contoso.com\horizon\Master"
+Export-Templates -Path "\\contoso.com\horizon\Master\Scripts"
 ```
 
 > **Note:** The target UNC path will host your core script files, application library (`AppLibrary`), package templates (`AppPackage`), and software installation media.

@@ -226,6 +226,18 @@
                     "Name":"BlockAADWorkplaceJoin",
                     "Value":"1",
                     "Type":"Dword"
+                },
+                {
+                    "Path":"hkcu:\\Control Panel\\Desktop",
+                    "Name":"ScreenSaveActive",
+                    "Value":"0",
+                    "Type":"Dword"
+                },
+                {
+                    "Path":"hkcu:\\Control Panel\\Desktop",
+                    "Name":"AutoLock",
+                    "Value":"0",
+                    "Type":"Dword"
                 }
             ],
             "PostScriptBlocks":[

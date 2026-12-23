@@ -1,0 +1,16 @@
+{
+    "Main":{
+        "Name":"{DataCenter:1}{Environment:1}{Role:1}-{date:yyMMdd}-{n:2}",
+        "Environment":"Production",
+        "Role":"Master",
+        "Template":"DPT-W1125H2-01",
+        "Folder":""
+    },
+    "AppPackage":{
+        "Name":"{DataCenter:1}{Environment:1}{Role:1}-{date:yyMMdd}-{n:2}",
+        "Environment":"Production",
+        "Role":"AppPackage",
+        "Template":"DPM-{date:yyMMdd}-01",
+        "Folder":""
+    }
+}

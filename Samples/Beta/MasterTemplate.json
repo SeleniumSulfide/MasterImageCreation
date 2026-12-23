@@ -1,0 +1,26 @@
+{
+    "Main":{
+        "VIServer":"vcsa.contoso.com",
+        "Datacenter":"Dallas",
+        "Cluster":"",
+        "ResourcePool":"",
+        "DataStore":"",
+        "Folder":"",
+        "Environment":"Production",
+        "Role":"Templat",
+        "Name":"{DataCenter:1}{Environment:1}{Role:1}-W1125H2-{n:2}",
+        "NICs":[
+            { 
+                "Switch":""
+            }
+        ],
+        "ISOPath":"",
+        "vCPU":"4",
+        "MemGB":"10",
+        "DiskGB":"100",
+        "Video":{
+            "Displays":"4",
+            "MemoMB":"128"
+        }
+    }
+}
